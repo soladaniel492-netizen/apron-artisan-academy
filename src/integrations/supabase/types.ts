@@ -23,6 +23,7 @@ export type Database = {
           name: string
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -49,6 +50,7 @@ export type Database = {
           price: string
           sort: number
         }
+        ComputedFields: never
         Insert: {
           group_name: string
           id?: string
@@ -76,6 +78,7 @@ export type Database = {
           price: string
           sort: number
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -104,6 +107,7 @@ export type Database = {
           updated_at: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           original_url: string
           updated_at?: string
@@ -126,6 +130,7 @@ export type Database = {
           phone: string
           program: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -152,6 +157,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -169,8 +175,8 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      admin_exists: { Args: never; Returns: boolean }
-      claim_first_admin: { Args: never; Returns: boolean }
+      admin_exists: { Args: Record<PropertyKey, never>; Returns: boolean }
+      claim_first_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
