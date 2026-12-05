@@ -121,11 +121,11 @@ export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () =>
                     href={orderLink(item.name, item.price)}
                     target="_blank"
                     rel="noreferrer noopener"
-                    aria-label={`Order ${item.name} on WhatsApp`}
+                    aria-label={`Enquire about ${item.name}`}
                     className="inline-flex h-9 items-center gap-2 rounded-sm bg-teal-deep px-4 text-[10px] tracking-[0.2em] text-clay-foreground uppercase transition-transform duration-300 hover:scale-105"
                   >
                     <MessageCircle className="h-4 w-4" aria-hidden />
-                    Order
+                    Enquire
                   </a>
                 </div>
               </div>

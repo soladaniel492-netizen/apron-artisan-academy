@@ -87,7 +87,7 @@ export function CatalogueCard({
             className="inline-flex items-center justify-center gap-2 rounded-md bg-teal-deep px-6 py-3 text-[11px] tracking-[0.2em] text-clay-foreground uppercase transition-opacity hover:opacity-90"
           >
             <MessageCircle className="h-4 w-4" aria-hidden />
-            Order on WhatsApp
+            Enquire now
           </a>
         </div>
       </div>

@@ -24,7 +24,7 @@ export function SiteHeader() {
   return (
     <header>
       <div className="bg-clay py-2 text-center text-xs tracking-[0.2em] text-clay-foreground uppercase">
-        Nationwide delivery across Nigeria · Order on WhatsApp
+        Nationwide delivery across Nigeria · Custom orders welcome
       </div>
       <nav className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-5">
         <Link to="/" className="flex items-center gap-3 leading-none">

@@ -18,12 +18,12 @@ export const Route = createFileRoute("/catalogue")({
       {
         name: "description",
         content:
-          "Browse our apron and culinary item catalogue with photos and prices, and order any piece directly on WhatsApp.",
+          "Browse Chef Store's apron and culinary item catalogue, with photos, prices and nationwide delivery.",
       },
       { property: "og:title", content: "Catalogue | Chef Store" },
       {
         property: "og:description",
-        content: "Aprons, knife rolls, chef whites and kitchen linens. Order on WhatsApp.",
+        content: "Aprons, chef uniforms, accessories and kitchen essentials made for your work.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://chefstore.ng/catalogue" },
@@ -50,8 +50,8 @@ function CataloguePage() {
               Every Piece We Make
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
-              Pick what you like, tap the WhatsApp button, and we'll confirm
-              sizing, colour and delivery in the chat.
+              Choose your pieces and send us your selections. We'll confirm
+              sizing, colour and delivery details with you.
             </p>
             <a
               href={whatsappLink("Hello Chef Store, please send me your full catalogue.")}
@@ -59,7 +59,7 @@ function CataloguePage() {
               rel="noreferrer noopener"
               className="mt-7 inline-block rounded-sm bg-primary px-8 py-3 text-xs tracking-[0.2em] text-primary-foreground uppercase"
             >
-              Chat with us
+              Get in touch
             </a>
           </Reveal>
         </section>

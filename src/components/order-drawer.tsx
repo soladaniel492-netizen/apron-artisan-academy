@@ -61,8 +61,8 @@ export function OrderDrawer() {
             <div className="flex h-full flex-col items-center justify-center text-center">
               <ShoppingBag className="h-10 w-10 text-muted-foreground/40" aria-hidden />
               <p className="mt-4 max-w-xs text-sm text-muted-foreground">
-                Tap "Add to order" on any piece and it lands here. When you're ready,
-                send the whole list to us in one WhatsApp message.
+                Add pieces to your list. When you're ready, send your selection
+                and we'll confirm availability, sizing and delivery details.
               </p>
               <Link
                 to="/catalogue"
@@ -120,7 +120,7 @@ export function OrderDrawer() {
               className="mt-4 flex w-full items-center justify-center gap-2 rounded-sm bg-primary px-6 py-3.5 text-[11px] tracking-[0.2em] text-primary-foreground uppercase transition-transform duration-300 hover:scale-[1.02]"
             >
               <MessageCircle className="h-4 w-4" aria-hidden />
-              Send order on WhatsApp
+              Send order request
             </a>
             <button
               onClick={clear}

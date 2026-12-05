@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Chef wears, service team uniforms, chef accessories and customized T shirts, made in Abuja with nationwide delivery. Order on WhatsApp.",
+          "Chef wears, service team uniforms, chef accessories and customized T shirts, made in Abuja with nationwide delivery.",
       },
       { property: "og:title", content: "Chef Store | Chef Wears & Uniforms" },
       {
@@ -73,7 +73,7 @@ function Index() {
               </p>
               <div className="mt-8 flex animate-fade-up flex-wrap items-center gap-4">
                 <Link to="/catalogue" className="hero-sheen rounded-sm bg-primary px-8 py-3 text-xs tracking-[0.2em] text-primary-foreground uppercase">View Catalogue</Link>
-                <a href={whatsappLink("Hello Chef Store, I'd like to place an order.")} target="_blank" rel="noreferrer noopener" className="underline-sweep pb-1 text-xs tracking-[0.2em] uppercase">Order on WhatsApp</a>
+                <a href={whatsappLink("Hello Chef Store, I'd like to place an order.")} target="_blank" rel="noreferrer noopener" className="underline-sweep pb-1 text-xs tracking-[0.2em] uppercase">Place an order</a>
               </div>
             </div>
             <div className="relative animate-fade-up">
@@ -84,11 +84,11 @@ function Index() {
         <section className="overflow-hidden border-y border-border bg-clay py-4"><div className="flex w-max animate-marquee gap-12 pr-12">{[...services, ...services, ...services, ...services].map((s, i) => <span key={`${s}-${i}`} className="flex items-center gap-12 text-[11px] tracking-[0.3em] text-clay-foreground uppercase">{s}<span className="h-1.5 w-1.5 rounded-full bg-primary" /></span>)}</div></section>
         <PhotoCarousel />
         <section className="mx-auto max-w-7xl px-6 py-16">
-          <Reveal><h2 className="text-center font-display text-3xl tracking-[0.15em] uppercase">Catalogue</h2><p className="mx-auto mt-4 max-w-lg text-center text-sm text-muted-foreground">Every piece is made to order. Tap any item to send us one WhatsApp message.</p></Reveal>
+          <Reveal><h2 className="text-center font-display text-3xl tracking-[0.15em] uppercase">Catalogue</h2><p className="mx-auto mt-4 max-w-lg text-center text-sm text-muted-foreground">Every piece is made to order. Choose an item and our team will help confirm the details.</p></Reveal>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{catalogue.slice(0, 4).map((item, i) => <Reveal key={item.name} delay={i * 170}><CatalogueCard item={item} colorOnHover /></Reveal>)}</div>
         </section>
         <section className="bg-sand"><div className="mx-auto grid max-w-7xl items-center gap-10 px-6 py-16 md:grid-cols-2"><Reveal><video src={media("/images/videos/apron-confidence.mp4")} autoPlay loop muted playsInline preload="metadata" aria-label="Chef Store aprons in use" className="aspect-[9/16] w-full max-w-sm rounded-sm object-cover shadow-xl md:justify-self-center" /></Reveal><Reveal delay={420}><h2 className="mt-4 font-display text-4xl leading-tight font-bold md:text-5xl">The right apron doesn't just complete your look.</h2><a href={whatsappLink("Hello Chef Store, I'd like to order an apron.")} target="_blank" rel="noreferrer noopener" className="mt-7 inline-flex items-center gap-2 rounded-sm bg-clay px-8 py-3 text-xs tracking-[0.2em] text-clay-foreground uppercase"><MessageCircle className="h-4 w-4" />Order yours</a></Reveal></div></section>
-        <section className="mx-auto max-w-7xl px-6 py-16"><div className="mt-10 grid grid-cols-2 gap-6 lg:grid-cols-4">{trends.map((t, i) => <Reveal key={t.name} delay={i * 170} className="text-center"><img src={media(t.img)} alt={t.name} loading="lazy" className="h-72 w-full object-cover object-top" /><h3 className="mt-4 font-display text-lg">{t.name}</h3><div className="mt-1 flex items-center justify-center gap-1 text-primary">{Array.from({ length: 5 }).map((_, s) => <Star key={s} className="h-3 w-3 fill-current" />)}</div><p className="mt-2 text-sm text-muted-foreground">{t.price}</p><a href={whatsappLink(`Hello Chef Store, I'd like to order the ${t.name}.`)} target="_blank" rel="noreferrer noopener" className="mt-3 inline-block border border-foreground px-6 py-2 text-[10px] tracking-[0.2em] uppercase">Order on WhatsApp</a></Reveal>)}</div></section>
+        <section className="mx-auto max-w-7xl px-6 py-16"><div className="mt-10 grid grid-cols-2 gap-6 lg:grid-cols-4">{trends.map((t, i) => <Reveal key={t.name} delay={i * 170} className="text-center"><img src={media(t.img)} alt={t.name} loading="lazy" className="h-72 w-full object-cover object-top" /><h3 className="mt-4 font-display text-lg">{t.name}</h3><div className="mt-1 flex items-center justify-center gap-1 text-primary">{Array.from({ length: 5 }).map((_, s) => <Star key={s} className="h-3 w-3 fill-current" />)}</div><p className="mt-2 text-sm text-muted-foreground">{t.price}</p><a href={whatsappLink(`Hello Chef Store, I'd like to order the ${t.name}.`)} target="_blank" rel="noreferrer noopener" className="mt-3 inline-block border border-foreground px-6 py-2 text-[10px] tracking-[0.2em] uppercase">Enquire now</a></Reveal>)}</div></section>
         <div className="bg-cream"><PriceList /></div>
         <section className="mx-auto grid max-w-7xl items-center gap-10 px-6 py-16 md:grid-cols-2"><Reveal><h2 className="mt-4 font-display text-4xl leading-tight font-bold md:text-5xl">Precision on the plate</h2><Link to="/kitchen" className="mt-7 inline-block rounded-sm bg-teal-deep px-8 py-3 text-xs tracking-[0.2em] text-clay-foreground uppercase">Into our kitchen</Link></Reveal><Reveal><video src={media("/images/videos/plating-kit.mp4")} autoPlay loop muted playsInline preload="metadata" aria-label="Professional chef plating kit" className="aspect-[9/16] w-full max-w-sm rounded-sm object-cover shadow-xl md:justify-self-center" /></Reveal></section>
       </main>
